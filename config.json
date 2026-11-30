@@ -1,0 +1,32 @@
+{
+  "modo": "paper",
+
+  "presupuesto_usd": 1000,
+  "simbolos": ["BTC/USD", "ETH/USD", "SOL/USD", "DOGE/USD", "AVAX/USD", "SHIB/USD", "LINK/USD", "TSLA", "COIN", "MSTR"],
+  "grupos": {
+    "BTC/USD": "cripto-mayor", "ETH/USD": "cripto-mayor",
+    "SOL/USD": "altcoins", "AVAX/USD": "altcoins", "LINK/USD": "altcoins",
+    "DOGE/USD": "memecoins", "SHIB/USD": "memecoins",
+    "COIN": "cripto-acciones", "MSTR": "cripto-acciones", "TSLA": "tesla"
+  },
+
+  "timeframe": "1Min",
+  "sma_rapida": 9,
+  "sma_lenta": 21,
+  "minutos_historial": 120,
+  "segundos_entre_ciclos": 20,
+  "max_minutos_operacion": 30,
+
+  "riesgo_por_operacion": 0.03,
+  "max_capital_por_operacion": 0.25,
+  "stop_loss": 0.015,
+  "take_profit": 0.03,
+  "comision": 0.0025,
+  "orden_minima_usd": 1,
+
+  "usar_gemini": true,
+  "modelo_gemini": "gemini-flash-latest",
+  "si_gemini_falla": "aprobar",
+
+  "dias_backtest": 7
+}
