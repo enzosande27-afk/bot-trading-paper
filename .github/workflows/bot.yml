@@ -1,0 +1,40 @@
+name: bot-trading
+
+# Turnos de ~5h50m en bucle rápido (ciclo cada 20 s). Un turno nuevo empieza cada 6 h.
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bot-trading
+  cancel-in-progress: false
+
+jobs:
+  turno:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bot en bucle
+        env:
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_MINUTOS: "345"
+        run: python bot.py run
+      - name: Guardar estado y operaciones
+        if: always()
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -f estado.json operaciones.csv bot.log 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "turno $(date -u +%F_%H:%M)"
+          git pull --rebase -q || true
+          git push
