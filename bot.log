@@ -301,3 +301,399 @@
 [2026-12-01 04:44:01Z] VENTA SHIB/USD a 3.75e-06 (señal venta, 12 min) pnl -1.15 $
 [2026-12-01 04:45:01Z] VENTA LINK/USD a 9.35965 (señal venta, 13 min) pnl -0.87 $
 [2026-12-01 04:45:41Z] Fin de turno, se guarda el estado.
+[2026-12-01 15:35:42Z] Bot en modo PAPER | capital libre 967.76 $ | ciclo cada 20 s | Gemini ON
+[2026-12-01 15:48:17Z] SOL/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 15:48:17Z] COMPRA SOL/USD 241.94$ a 73.4031
+[2026-12-01 15:48:17Z] DOGE/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 15:48:17Z] COMPRA DOGE/USD 181.45$ a 0.0592328
+[2026-12-01 15:48:17Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 15:48:17Z] TSLA: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 15:48:18Z] COMPRA TSLA 136.09$ a 419.22
+[2026-12-01 15:48:39Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 15:49:00Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 15:50:03Z] ETH/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 15:50:03Z] COMPRA ETH/USD 102.07$ a 1696.507
+[2026-12-01 15:50:03Z] VENTA TSLA a 419.65 (señal venta, 2 min) pnl -0.54 $
+[2026-12-01 15:51:06Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 15:51:27Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 15:51:48Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 15:53:12Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 15:53:33Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 15:53:54Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 15:56:20Z] TSLA: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 15:56:21Z] COMPRA TSLA 110.44$ a 420.26
+[2026-12-01 16:02:18Z] MSTR: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 16:02:18Z] COMPRA MSTR 82.83$ a 86.38
+[2026-12-01 16:09:17Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 16:09:38Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 16:09:59Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 16:13:08Z] VENTA ETH/USD a 1693.349 (señal venta, 23 min) pnl -0.70 $
+[2026-12-01 16:13:08Z] VENTA SOL/USD a 73.2171 (señal venta, 25 min) pnl -1.82 $
+[2026-12-01 16:14:11Z] VENTA DOGE/USD a 0.0591706 (señal venta, 26 min) pnl -1.10 $
+[2026-12-01 16:18:02Z] VENTA MSTR a 85.97 (señal venta, 16 min) pnl -0.80 $
+[2026-12-01 16:26:26Z] VENTA TSLA a 423.265 (tiempo 30m, 30 min) pnl +0.23 $
+[2026-12-01 16:31:21Z] AVAX/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 16:31:21Z] COMPRA AVAX/USD 240.76$ a 6.6172
+[2026-12-01 16:33:06Z] DOGE/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 16:33:06Z] COMPRA DOGE/USD 180.57$ a 0.05910815
+[2026-12-01 16:34:09Z] SOL/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 16:34:30Z] SOL/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 16:34:51Z] SOL/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 16:37:19Z] VENTA AVAX/USD a 6.60587 (señal venta, 6 min) pnl -1.61 $
+[2026-12-01 16:45:01Z] COIN: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 16:45:01Z] COMPRA COIN 195.21$ a 111.83
+[2026-12-01 16:46:04Z] BTC/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 16:46:04Z] COMPRA BTC/USD 146.41$ a 60716.34
+[2026-12-01 16:46:04Z] VENTA COIN a 111.88 (señal venta, 1 min) pnl -0.89 $
+[2026-12-01 16:47:08Z] COIN: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 16:47:08Z] COMPRA COIN 158.39$ a 112.19
+[2026-12-01 16:48:11Z] MSTR: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 16:48:32Z] MSTR: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 16:48:53Z] MSTR: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 16:49:14Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 16:49:35Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 16:49:56Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 16:50:17Z] LINK/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 16:50:17Z] COMPRA LINK/USD 118.79$ a 9.1255
+[2026-12-01 16:51:21Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 16:51:21Z] TSLA: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 16:51:21Z] COMPRA TSLA 89.09$ a 424.36
+[2026-12-01 16:51:42Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 16:57:18Z] VENTA DOGE/USD a 0.0592159 (señal venta, 24 min) pnl -0.57 $
+[2026-12-01 17:01:10Z] VENTA BTC/USD a 60601.5 (señal venta, 15 min) pnl -1.01 $
+[2026-12-01 17:08:08Z] VENTA COIN a 112.18 (señal venta, 21 min) pnl -0.81 $
+[2026-12-01 17:09:11Z] VENTA TSLA a 423.8 (señal venta, 18 min) pnl -0.56 $
+[2026-12-01 17:10:14Z] ETH/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 17:10:15Z] COMPRA ETH/USD 209.7$ a 1687.6595
+[2026-12-01 17:11:17Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 17:11:17Z] MSTR: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 17:11:18Z] COMPRA MSTR 157.27$ a 86.32
+[2026-12-01 17:11:38Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 17:11:59Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 17:13:02Z] SOL/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 17:13:23Z] SOL/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 17:13:44Z] SOL/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 17:14:05Z] DOGE/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 17:14:05Z] COMPRA DOGE/USD 117.96$ a 0.05918145
+[2026-12-01 17:20:24Z] VENTA LINK/USD a 9.142975 (tiempo 30m, 30 min) pnl -0.37 $
+[2026-12-01 17:22:09Z] VENTA MSTR a 85.93 (señal venta, 11 min) pnl -1.49 $
+[2026-12-01 17:23:12Z] VENTA ETH/USD a 1684.5845 (señal venta, 13 min) pnl -1.43 $
+[2026-12-01 17:23:12Z] VENTA DOGE/USD a 0.0590035 (señal venta, 9 min) pnl -0.94 $
+[2026-12-01 17:31:13Z] TSLA: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 17:31:13Z] COMPRA TSLA 238.34$ a 423.985
+[2026-12-01 17:38:11Z] SOL/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 17:38:12Z] COMPRA SOL/USD 178.75$ a 73.28745
+[2026-12-01 17:38:12Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 17:38:12Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 17:38:32Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 17:38:32Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 17:38:53Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 17:38:53Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 17:39:14Z] DOGE/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 17:39:15Z] COMPRA DOGE/USD 134.07$ a 0.059145
+[2026-12-01 17:41:21Z] ETH/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 17:41:21Z] COMPRA ETH/USD 100.55$ a 1689.35
+[2026-12-01 17:41:21Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 17:41:42Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 17:42:03Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 17:42:03Z] MSTR: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 17:42:03Z] COMPRA MSTR 75.41$ a 86.35
+[2026-12-01 17:42:24Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 17:42:45Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 17:45:12Z] VENTA TSLA a 423.505 (señal venta, 14 min) pnl -1.46 $
+[2026-12-01 17:51:09Z] VENTA MSTR a 85.67 (señal venta, 9 min) pnl -0.97 $
+[2026-12-01 17:54:17Z] VENTA ETH/USD a 1685.843 (señal venta, 13 min) pnl -0.71 $
+[2026-12-01 17:54:18Z] VENTA SOL/USD a 73.18775 (señal venta, 16 min) pnl -1.13 $
+[2026-12-01 17:55:21Z] VENTA DOGE/USD a 0.059118 (señal venta, 16 min) pnl -0.73 $
+[2026-12-01 18:19:08Z] SOL/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 18:19:08Z] COMPRA SOL/USD 237.09$ a 73.1175
+[2026-12-01 18:19:09Z] DOGE/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 18:19:09Z] COMPRA DOGE/USD 177.82$ a 0.0590168
+[2026-12-01 18:19:09Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 18:19:30Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 18:19:51Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 18:20:12Z] BTC/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 18:20:12Z] COMPRA BTC/USD 133.36$ a 60428.702
+[2026-12-01 18:20:12Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 18:20:33Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 18:20:54Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 18:22:18Z] TSLA: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 18:22:18Z] COMPRA TSLA 100.02$ a 422.35
+[2026-12-01 18:25:06Z] MSTR: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 18:25:06Z] COMPRA MSTR 75.02$ a 85.48
+[2026-12-01 18:28:16Z] VENTA SOL/USD a 73.039 (señal venta, 9 min) pnl -1.44 $
+[2026-12-01 18:29:19Z] VENTA DOGE/USD a 0.0589925 (señal venta, 10 min) pnl -0.96 $
+[2026-12-01 18:29:19Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:29:40Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:30:01Z] DOGE/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 18:30:02Z] COMPRA DOGE/USD 159.39$ a 0.05897
+[2026-12-01 18:30:02Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:30:23Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:30:44Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:31:05Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 18:31:05Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:31:26Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 18:31:26Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:31:47Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 18:31:47Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:32:08Z] SOL/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 18:32:08Z] COMPRA SOL/USD 119.54$ a 73.13075
+[2026-12-01 18:32:08Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 18:32:08Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:32:29Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 18:32:29Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:32:50Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 18:32:50Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 18:35:17Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 18:35:38Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 18:35:59Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 18:38:04Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 18:38:25Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 18:38:46Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 18:42:16Z] VENTA TSLA a 422.7 (señal venta, 20 min) pnl -0.42 $
+[2026-12-01 18:50:18Z] VENTA BTC/USD a 60827.9385 (tiempo 30m, 30 min) pnl +0.21 $
+[2026-12-01 18:52:03Z] TSLA: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 18:52:03Z] COMPRA TSLA 147.95$ a 422.65
+[2026-12-01 18:55:11Z] VENTA MSTR a 85.76 (tiempo 30m, 30 min) pnl -0.13 $
+[2026-12-01 19:00:05Z] VENTA DOGE/USD a 0.05915785 (tiempo 30m, 30 min) pnl -0.29 $
+[2026-12-01 19:02:11Z] VENTA SOL/USD a 73.7058 (tiempo 30m, 30 min) pnl +0.34 $
+[2026-12-01 19:03:15Z] VENTA TSLA a 422.61 (señal venta, 11 min) pnl -0.75 $
+[2026-12-01 19:09:12Z] MSTR: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:09:12Z] COMPRA MSTR 236.23$ a 85.915
+[2026-12-01 19:11:18Z] AVAX/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:11:18Z] COMPRA AVAX/USD 177.17$ a 6.61151
+[2026-12-01 19:11:18Z] SHIB/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:11:19Z] COMPRA SHIB/USD 132.88$ a 3.7e-06
+[2026-12-01 19:12:01Z] ETH/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:12:01Z] COMPRA ETH/USD 99.66$ a 1691.492
+[2026-12-01 19:12:01Z] DOGE/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 19:12:01Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 19:12:22Z] DOGE/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 19:12:22Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 19:12:43Z] DOGE/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 19:12:43Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 19:15:10Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:15:31Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:15:52Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:16:13Z] VENTA AVAX/USD a 6.601735 (señal venta, 5 min) pnl -1.15 $
+[2026-12-01 19:16:13Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:16:34Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:16:55Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:17:16Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 19:17:16Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:17:37Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 19:17:37Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:17:57Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 19:17:57Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:18:19Z] VENTA SHIB/USD a 3.69e-06 (señal venta, 7 min) pnl -1.02 $
+[2026-12-01 19:18:19Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:18:39Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 19:19:00Z] SOL/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:19:01Z] COMPRA SOL/USD 151.71$ a 73.7155
+[2026-12-01 19:24:15Z] VENTA ETH/USD a 1690.047 (señal venta, 12 min) pnl -0.58 $
+[2026-12-01 19:26:21Z] ETH/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:26:21Z] COMPRA ETH/USD 138.56$ a 1688.95
+[2026-12-01 19:26:21Z] VENTA SOL/USD a 73.565 (señal venta, 7 min) pnl -1.07 $
+[2026-12-01 19:27:03Z] VENTA ETH/USD a 1688.755 (señal venta, 1 min) pnl -0.71 $
+[2026-12-01 19:30:12Z] VENTA MSTR a 85.84 (señal venta, 21 min) pnl -1.38 $
+[2026-12-01 19:36:08Z] AVAX/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:36:08Z] COMPRA AVAX/USD 234.75$ a 6.6025
+[2026-12-01 19:40:20Z] SOL/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 19:40:41Z] SOL/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 19:41:02Z] ETH/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:41:02Z] COMPRA ETH/USD 176.06$ a 1690.29
+[2026-12-01 19:42:05Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 19:42:26Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 19:42:47Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 19:43:08Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 19:43:08Z] DOGE/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:43:08Z] COMPRA DOGE/USD 132.05$ a 0.0591715
+[2026-12-01 19:43:29Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 19:43:50Z] BTC/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 19:49:04Z] VENTA ETH/USD a 1689.12 (señal venta, 8 min) pnl -1.00 $
+[2026-12-01 19:50:07Z] TSLA: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 19:50:07Z] COMPRA TSLA 142.8$ a 422.38
+[2026-12-01 19:53:15Z] VENTA AVAX/USD a 6.5917 (señal venta, 17 min) pnl -1.55 $
+[2026-12-01 20:00:16Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 20:00:37Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 20:00:58Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 20:05:10Z] VENTA DOGE/USD a 0.059185 (señal venta, 22 min) pnl -0.63 $
+[2026-12-01 20:13:13Z] VENTA TSLA a 422.09 (señal venta, 23 min) pnl -0.81 $
+[2026-12-01 20:23:02Z] BTC/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 20:23:02Z] COMPRA BTC/USD 233.75$ a 60521.16
+[2026-12-01 20:25:08Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 20:25:08Z] SOL/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 20:25:08Z] COMPRA SOL/USD 175.32$ a 73.649
+[2026-12-01 20:25:08Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:25:29Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 20:25:29Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:25:50Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 20:25:50Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:26:11Z] DOGE/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 20:26:11Z] COMPRA DOGE/USD 131.49$ a 0.0593055
+[2026-12-01 20:26:11Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:26:32Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:26:53Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:28:17Z] MSTR: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 20:28:17Z] COMPRA MSTR 98.61$ a 85.19
+[2026-12-01 20:29:20Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 20:29:41Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 20:30:02Z] TSLA: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 20:30:02Z] COMPRA TSLA 73.96$ a 422.37
+[2026-12-01 20:36:20Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 20:36:40Z] COIN: compra ignorada (ya hay posición en el grupo 'cripto-acciones')
+[2026-12-01 20:37:02Z] VENTA BTC/USD a 60456.305 (señal venta, 14 min) pnl -1.42 $
+[2026-12-01 20:46:07Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:46:07Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 20:46:28Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:46:28Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 20:46:49Z] AVAX/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:46:49Z] SHIB/USD: compra ignorada (ya hay posición en el grupo 'memecoins')
+[2026-12-01 20:47:10Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:47:31Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:47:51Z] LINK/USD: compra ignorada (ya hay posición en el grupo 'altcoins')
+[2026-12-01 20:48:12Z] BTC/USD: señal de compra -> Gemini APRUEBA: Gemini no disponible (HTTP 403: {
+  "error": {
+    "code": 403,
+    "message": "The Gemini API free ti)
+[2026-12-01 20:48:13Z] COMPRA BTC/USD 113.55$ a 60540.095
+[2026-12-01 20:48:13Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 20:48:33Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 20:48:54Z] ETH/USD: compra ignorada (ya hay posición en el grupo 'cripto-mayor')
+[2026-12-01 20:55:10Z] VENTA SOL/USD a 73.533 (tiempo 30m, 30 min) pnl -1.15 $
+[2026-12-01 20:56:13Z] VENTA DOGE/USD a 0.0591899 (tiempo 30m, 30 min) pnl -0.91 $
+[2026-12-01 20:58:18Z] VENTA BTC/USD a 60414.707 (señal venta, 10 min) pnl -0.80 $
+[2026-12-01 20:58:19Z] VENTA MSTR a 85.28 (tiempo 30m, 30 min) pnl -0.39 $
+[2026-12-01 21:20:56Z] Fin de turno, se guarda el estado.
