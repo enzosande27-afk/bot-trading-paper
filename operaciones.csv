@@ -1,0 +1,161 @@
+fecha,simbolo,accion,motivo,precio,importe_usd,pnl_usd,capital
+2026-11-30T23:34:02+00:00,SOL/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",72.403,250.0,0,750.0
+2026-11-30T23:39:04+00:00,BTC/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",59639.4,187.5,0,562.5
+2026-11-30T23:40:05+00:00,DOGE/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",0.05937,140.62,0,421.88
+2026-11-30T23:53:12+00:00,BTC/USD,VENTA,señal venta,59566.088,186.33,-1.1657,608.21
+2026-11-30T23:54:12+00:00,SOL/USD,VENTA,señal venta,72.4535,248.93,-1.0749,857.14
+2026-11-30T23:54:12+00:00,DOGE/USD,VENTA,señal venta,0.0592854,139.72,-0.9016,996.86
+2026-12-01T00:13:00+00:00,SHIB/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",3.705e-06,249.21,0,747.65
+2026-12-01T00:18:03+00:00,BTC/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",59450.565,186.91,0,560.74
+2026-12-01T00:22:04+00:00,SHIB/USD,VENTA,señal venta,3.695e-06,247.3,-1.9138,808.03
+2026-12-01T00:24:05+00:00,BTC/USD,VENTA,señal venta,59356.025,185.68,-1.2291,993.71
+2026-12-01T00:36:11+00:00,BTC/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",59496.7825,248.43,0,745.28
+2026-12-01T00:36:11+00:00,LINK/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",9.1768515,186.32,0,558.96
+2026-12-01T00:37:12+00:00,SHIB/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",3.7e-06,139.74,0,419.22
+2026-12-01T00:46:16+00:00,LINK/USD,VENTA,señal venta,9.157105,184.99,-1.3294,604.22
+2026-12-01T00:47:16+00:00,BTC/USD,VENTA,señal venta,59307.5305,246.4,-2.0269,850.62
+2026-12-01T00:55:19+00:00,ETH/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",1660.162,212.65,0,637.97
+2026-12-01T00:56:20+00:00,SOL/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",72.07645,159.49,0,478.48
+2026-12-01T01:03:02+00:00,SHIB/USD,VENTA,señal venta,3.695e-06,138.85,-0.8857,617.33
+2026-12-01T01:04:03+00:00,SOL/USD,VENTA,señal venta,72.015,158.56,-0.9318,775.89
+2026-12-01T01:08:04+00:00,ETH/USD,VENTA,señal venta,1658.8355,211.42,-1.231,987.31
+2026-12-01T01:10:05+00:00,AVAX/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",6.54621,246.83,0,740.48
+2026-12-01T01:11:06+00:00,ETH/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",1660.85,185.12,0,555.36
+2026-12-01T01:12:06+00:00,SHIB/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",3.72e-06,138.84,0,416.52
+2026-12-01T01:20:10+00:00,AVAX/USD,VENTA,señal venta,6.5355,245.2,-1.6344,661.72
+2026-12-01T01:21:10+00:00,ETH/USD,VENTA,señal venta,1656.7,183.74,-1.3847,845.45
+2026-12-01T01:23:11+00:00,SHIB/USD,VENTA,señal venta,3.705e-06,137.59,-1.2504,983.04
+2026-12-01T01:37:17+00:00,ETH/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",1658.525,245.76,0,737.28
+2026-12-01T01:38:17+00:00,SOL/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",72.09485,184.32,0,552.96
+2026-12-01T01:42:19+00:00,DOGE/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",0.0592755,138.24,0,414.72
+2026-12-01T01:51:03+00:00,ETH/USD,VENTA,señal venta,1654.718,243.97,-1.7886,658.69
+2026-12-01T01:51:03+00:00,SOL/USD,VENTA,señal venta,71.994,183.14,-1.177,841.84
+2026-12-01T01:53:04+00:00,DOGE/USD,VENTA,señal venta,0.0591,137.14,-1.0976,978.98
+2026-12-01T01:55:06+00:00,LINK/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",9.16435,244.74,0,734.24
+2026-12-01T02:02:10+00:00,BTC/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",59278.65,183.56,0,550.68
+2026-12-01T02:05:12+00:00,DOGE/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",0.05939625,137.67,0,413.01
+2026-12-01T02:25:22+00:00,LINK/USD,VENTA,tiempo 30m,9.291245,246.89,2.1497,659.9
+2026-12-01T02:32:25+00:00,BTC/USD,VENTA,tiempo 30m,60254.6,185.65,2.0903,845.55
+2026-12-01T02:35:26+00:00,DOGE/USD,VENTA,tiempo 30m,0.0600599,138.51,0.8431,984.06
+2026-12-01T02:49:12+00:00,AVAX/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",6.6715,246.02,0,738.04
+2026-12-01T02:51:13+00:00,ETH/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",1694.5865,184.51,0,553.53
+2026-12-01T02:51:13+00:00,SHIB/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",3.78e-06,138.38,0,415.15
+2026-12-01T03:01:17+00:00,ETH/USD,VENTA,señal venta,1688.8005,182.96,-1.5482,598.11
+2026-12-01T03:01:17+00:00,AVAX/USD,VENTA,señal venta,6.66443,244.53,-1.488,842.64
+2026-12-01T03:01:17+00:00,SHIB/USD,VENTA,señal venta,3.755e-06,136.78,-1.6017,979.42
+2026-12-01T03:06:20+00:00,LINK/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",9.37995,244.86,0,734.56
+2026-12-01T03:07:00+00:00,BTC/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",60388.75,183.64,0,550.92
+2026-12-01T03:19:05+00:00,BTC/USD,VENTA,señal venta,60183.595,182.1,-1.5378,733.03
+2026-12-01T03:21:06+00:00,LINK/USD,VENTA,señal venta,9.37505,243.51,-1.35,976.53
+2026-12-01T03:27:08+00:00,ETH/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",1700.3515,244.13,0,732.4
+2026-12-01T03:27:08+00:00,LINK/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",9.416455,183.1,0,549.3
+2026-12-01T03:28:09+00:00,SHIB/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",3.74e-06,137.33,0,411.97
+2026-12-01T03:51:00+00:00,LINK/USD,VENTA,señal venta,9.384955,181.58,-1.5238,593.55
+2026-12-01T03:55:02+00:00,ETH/USD,VENTA,señal venta,1701.74,243.11,-1.0208,836.66
+2026-12-01T03:58:23+00:00,SHIB/USD,VENTA,tiempo 30m,3.77e-06,137.74,0.4103,974.4
+2026-12-01T04:00:04+00:00,ETH/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",1704.2,243.6,0,730.8
+2026-12-01T04:00:04+00:00,SOL/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",73.8495,182.7,0,548.1
+2026-12-01T04:11:08+00:00,ETH/USD,VENTA,señal venta,1700.7805,241.9,-1.7028,790.0
+2026-12-01T04:13:09+00:00,SOL/USD,VENTA,señal venta,73.69475,181.41,-1.2933,971.4
+2026-12-01T04:32:16+00:00,BTC/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",60494.437,242.85,0,728.55
+2026-12-01T04:32:16+00:00,SHIB/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",3.755e-06,182.14,0,546.41
+2026-12-01T04:32:16+00:00,LINK/USD,COMPRA,"SMA cruce + Gemini: Gemini no disponible (HTTP 403: {
+  ""error"": {
+    ""code"": 403,
+    ""message"": ""The Gemini API free ti)",9.37265,136.6,0,409.81
+2026-12-01T04:44:01+00:00,BTC/USD,VENTA,señal venta,60390.616,241.22,-1.6274,651.04
+2026-12-01T04:44:01+00:00,SHIB/USD,VENTA,señal venta,3.75e-06,180.99,-1.1509,832.03
+2026-12-01T04:45:01+00:00,LINK/USD,VENTA,señal venta,9.35965,135.73,-0.8707,967.76
