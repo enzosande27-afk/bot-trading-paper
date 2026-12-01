@@ -1,26 +1,35 @@
 {
   "modo": "paper",
-
   "presupuesto_usd": 1000,
-  "simbolos": ["BTC/USD", "ETH/USD", "SOL/USD", "DOGE/USD", "AVAX/USD", "SHIB/USD", "LINK/USD", "TSLA", "COIN", "MSTR"],
-  "grupos": {
-    "BTC/USD": "cripto-mayor", "ETH/USD": "cripto-mayor",
-    "SOL/USD": "altcoins", "AVAX/USD": "altcoins", "LINK/USD": "altcoins",
-    "DOGE/USD": "memecoins", "SHIB/USD": "memecoins",
-    "COIN": "cripto-acciones", "MSTR": "cripto-acciones", "TSLA": "tesla"
-  },
+
+  "universo_auto": true,
+  "max_simbolos": 10,
+  "min_velas_liquidez": 120,
+  "minutos_cambio_universo": 60,
+  "simbolos_fijos": [],
+  "excluir": ["USDT/USD", "USDC/USD", "DAI/USD", "PAXG/USD", "USDG/USD"],
+  "acciones": ["TSLA", "COIN", "MSTR", "HOOD", "PLTR"],
+  "grupos": {"COIN": "cripto", "MSTR": "cripto", "HOOD": "cripto"},
+  "max_posiciones": 4,
+  "max_por_grupo": 3,
 
   "timeframe": "1Min",
   "sma_rapida": 9,
   "sma_lenta": 21,
+  "sma_tendencia": 50,
   "minutos_historial": 120,
   "segundos_entre_ciclos": 20,
   "max_minutos_operacion": 30,
 
+  "atr_periodo": 14,
+  "stop_atr": 1.5,
+  "ratio_tp": 2.0,
+  "trailing_atr": 1.0,
+  "stop_min": 0.004,
+  "stop_max": 0.03,
+
   "riesgo_por_operacion": 0.03,
-  "max_capital_por_operacion": 0.25,
-  "stop_loss": 0.015,
-  "take_profit": 0.03,
+  "max_capital_por_operacion": 0.3,
   "comision": 0.0025,
   "orden_minima_usd": 1,
 
@@ -28,5 +37,6 @@
   "modelo_gemini": "gemini-flash-latest",
   "si_gemini_falla": "aprobar",
 
+  "minutos_latido": 5,
   "dias_backtest": 7
 }
