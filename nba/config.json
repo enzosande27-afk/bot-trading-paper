@@ -1,0 +1,23 @@
+{
+  "bankroll_inicial": 1000,
+  "inicio_historial": "2025-10-21",
+  "inicio_backtest": "2025-12-01",
+
+  "elo_k": 20,
+  "elo_ventaja_local": 70,
+  "elo_back_to_back": 25,
+  "elo_por_punto": 28,
+  "partidos_forma": 15,
+  "desv_margen": 12.0,
+  "desv_total": 18.0,
+
+  "valor_minimo": {"moneyline": 0.04, "handicap": 0.04, "total": 0.05},
+  "max_discrepancia_mercado": 0.08,
+  "filtro_movimiento_prob": 0.03,
+  "filtro_movimiento_puntos": 1.5,
+
+  "fraccion_kelly": 0.25,
+  "max_stake_pct": 0.04,
+  "stake_minimo": 2,
+  "max_apuestas_dia": 6
+}
