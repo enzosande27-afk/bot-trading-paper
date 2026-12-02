@@ -697,3 +697,1431 @@
 [2026-12-01 20:58:18Z] VENTA BTC/USD a 60414.707 (señal venta, 10 min) pnl -0.80 $
 [2026-12-01 20:58:19Z] VENTA MSTR a 85.28 (tiempo 30m, 30 min) pnl -0.39 $
 [2026-12-01 21:20:56Z] Fin de turno, se guarda el estado.
+[2026-12-02 15:00:13Z] Bot v2 en modo PAPER | capital libre 856.38 $ | ciclo cada 20 s | Gemini ON
+[2026-12-02 15:00:16Z] Criptos disponibles en Alpaca: AAVE/USD, ADA/USD, ARB/USD, AVAX/USD, BAT/USD, BCH/USD, BONK/USD, BTC/USD, CRV/USD, DOGE/USD, DOT/USD, ETH/USD, FIL/USD, GRT/USD, HYPE/USD, LDO/USD, LINK/USD, LTC/USD, ONDO/USD, PEPE/USD, POL/USD, RENDER/USD, SHIB/USD, SKY/USD, SOL/USD, SUSHI/USD, TRUMP/USD, UNI/USD, WIF/USD, XRP/USD, XTZ/USD, YFI/USD
+[2026-12-02 15:00:16Z] Universo elegido (volatilidad 1 min): FIL/USD 0.20%, TRUMP/USD 0.17%, BONK/USD 0.16%, PEPE/USD 0.15%, SUSHI/USD 0.14%, UNI/USD 0.13%, SKY/USD 0.13%, WIF/USD 0.13%, ARB/USD 0.13%, SHIB/USD 0.13%
+[2026-12-02 15:00:17Z] LATIDO | cuenta Alpaca 99,882.94 $ (hoy -0.90 $) | capital libre del bot 856.38 $ | posiciones: TSLA stop 416.034 tp 435.041 | vigilando 10 activos
+[2026-12-02 15:05:26Z] LATIDO | cuenta Alpaca 99,883.12 $ (hoy -0.72 $) | capital libre del bot 856.38 $ | posiciones: TSLA stop 416.034 tp 435.041 | vigilando 10 activos
+[2026-12-02 15:10:35Z] LATIDO | cuenta Alpaca 99,883.25 $ (hoy -0.59 $) | capital libre del bot 856.38 $ | posiciones: TSLA stop 416.034 tp 435.041 | vigilando 10 activos
+[2026-12-02 15:15:44Z] LATIDO | cuenta Alpaca 99,883.54 $ (hoy -0.30 $) | capital libre del bot 856.38 $ | posiciones: TSLA stop 416.034 tp 435.041 | vigilando 10 activos
+[2026-12-02 15:20:12Z] VENTA TSLA a 423.155 (tiempo 30m, 1130 min) pnl -0.23 $
+[2026-12-02 15:20:54Z] LATIDO | cuenta Alpaca 99,883.56 $ (hoy -0.28 $) | capital libre del bot 930.11 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 15:26:03Z] LATIDO | cuenta Alpaca 99,883.56 $ (hoy -0.28 $) | capital libre del bot 930.11 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 15:31:13Z] LATIDO | cuenta Alpaca 99,883.56 $ (hoy -0.28 $) | capital libre del bot 930.11 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 15:36:22Z] LATIDO | cuenta Alpaca 99,883.56 $ (hoy -0.28 $) | capital libre del bot 930.11 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 15:41:31Z] LATIDO | cuenta Alpaca 99,883.56 $ (hoy -0.28 $) | capital libre del bot 930.11 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 15:46:41Z] LATIDO | cuenta Alpaca 99,883.56 $ (hoy -0.28 $) | capital libre del bot 930.11 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 15:51:50Z] LATIDO | cuenta Alpaca 99,883.56 $ (hoy -0.28 $) | capital libre del bot 930.11 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 15:52:11Z] GEMINI DESACTIVADO este turno. Error completo: HTTP 403: {   "error": {     "code": 403,     "message": "The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://ai.google.dev/gemini-api/docs/troubleshooting#project-unavailable.",     "status": "PERMISSION_DENIED"   } } 
+[2026-12-02 15:52:11Z] MSTR: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: Gemini no disponible
+[2026-12-02 15:52:11Z] COMPRA MSTR 279.03$ a 84.24
+[2026-12-02 15:56:39Z] VENTA MSTR a 84.44 (trailing, 4 min) pnl -0.73 $
+[2026-12-02 15:57:00Z] COIN: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 15:57:00Z] COMPRA COIN 278.81$ a 108.805
+[2026-12-02 15:57:00Z] LATIDO | cuenta Alpaca 99,884.70 $ (hoy +0.86 $) | capital libre del bot 650.57 $ | posiciones: COIN stop 108.37 tp 109.675 | vigilando 10 activos
+[2026-12-02 15:59:25Z] VENTA COIN a 109.1 (trailing, 2 min) pnl -0.64 $
+[2026-12-02 16:00:06Z] PEPE/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:00:06Z] COMPRA PEPE/USD 278.62$ a 3.455e-06
+[2026-12-02 16:00:28Z] Criptos disponibles en Alpaca: AAVE/USD, ADA/USD, ARB/USD, AVAX/USD, BAT/USD, BCH/USD, BONK/USD, BTC/USD, CRV/USD, DOGE/USD, DOT/USD, ETH/USD, FIL/USD, GRT/USD, HYPE/USD, LDO/USD, LINK/USD, LTC/USD, ONDO/USD, PEPE/USD, POL/USD, RENDER/USD, SHIB/USD, SKY/USD, SOL/USD, SUSHI/USD, TRUMP/USD, UNI/USD, WIF/USD, XRP/USD, XTZ/USD, YFI/USD
+[2026-12-02 16:00:28Z] Universo elegido (volatilidad 1 min): FIL/USD 0.22%, TRUMP/USD 0.17%, PEPE/USD 0.16%, BONK/USD 0.16%, SUSHI/USD 0.13%, HYPE/USD 0.13%, ARB/USD 0.13%, SKY/USD 0.13%, UNI/USD 0.13%, WIF/USD 0.13%
+[2026-12-02 16:02:11Z] LATIDO | cuenta Alpaca 99,883.46 $ (hoy -0.38 $) | capital libre del bot 650.12 $ | posiciones: PEPE/USD stop 3.44118e-06 tp 3.48264e-06 | vigilando 10 activos
+[2026-12-02 16:07:21Z] LATIDO | cuenta Alpaca 99,883.46 $ (hoy -0.38 $) | capital libre del bot 650.12 $ | posiciones: PEPE/USD stop 3.44118e-06 tp 3.48264e-06 | vigilando 10 activos
+[2026-12-02 16:11:08Z] SUSHI/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:11:09Z] COMPRA SUSHI/USD 195.04$ a 0.151645
+[2026-12-02 16:12:32Z] LATIDO | cuenta Alpaca 99,879.56 $ (hoy -4.28 $) | capital libre del bot 455.08 $ | posiciones: PEPE/USD stop 3.44118e-06 tp 3.48264e-06, SUSHI/USD stop 0.151038 tp 0.152858 | vigilando 10 activos
+[2026-12-02 16:16:19Z] TRUMP/USD: señal de compra (stop -0.44%, objetivo +0.89%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:16:19Z] COMPRA TRUMP/USD 136.52$ a 0.7856315
+[2026-12-02 16:17:42Z] LATIDO | cuenta Alpaca 99,884.20 $ (hoy +0.36 $) | capital libre del bot 318.56 $ | posiciones: PEPE/USD stop 3.44118e-06 tp 3.48264e-06, SUSHI/USD stop 0.151038 tp 0.152858, TRUMP/USD stop 0.782139 tp 0.792616 | vigilando 10 activos
+[2026-12-02 16:19:05Z] VENTA TRUMP/USD a 0.7816145 (stop-loss, 3 min) pnl -1.38 $
+[2026-12-02 16:22:11Z] VENTA PEPE/USD a 3.44e-06 (stop-loss, 22 min) pnl -2.59 $
+[2026-12-02 16:22:11Z] VENTA SUSHI/USD a 0.1503605 (stop-loss, 11 min) pnl -2.62 $
+[2026-12-02 16:22:52Z] LATIDO | cuenta Alpaca 99,877.51 $ (hoy -6.33 $) | capital libre del bot 922.15 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 16:28:02Z] LATIDO | cuenta Alpaca 99,877.51 $ (hoy -6.33 $) | capital libre del bot 922.15 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 16:33:11Z] LATIDO | cuenta Alpaca 99,877.51 $ (hoy -6.33 $) | capital libre del bot 922.15 $ | posiciones: ninguna | vigilando 10 activos
+[2026-12-02 16:35:16Z] SUSHI/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:35:16Z] COMPRA SUSHI/USD 276.64$ a 0.15135
+[2026-12-02 16:35:16Z] ARB/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:35:16Z] COMPRA ARB/USD 193.65$ a 0.11809
+[2026-12-02 16:35:16Z] HOOD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:35:16Z] COMPRA HOOD 135.56$ a 75.33
+[2026-12-02 16:38:22Z] LATIDO | cuenta Alpaca 99,871.81 $ (hoy -12.03 $) | capital libre del bot 316.30 $ | posiciones: SUSHI/USD stop 0.150745 tp 0.152561, ARB/USD stop 0.117618 tp 0.119035, HOOD stop 75.0287 tp 75.9326 | vigilando 10 activos
+[2026-12-02 16:40:05Z] VENTA SUSHI/USD a 0.15064 (stop-loss, 5 min) pnl -2.67 $
+[2026-12-02 16:42:30Z] VENTA ARB/USD a 0.118395 (trailing, 7 min) pnl -0.47 $
+[2026-12-02 16:43:11Z] TRUMP/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:43:12Z] COMPRA TRUMP/USD 235.03$ a 0.782775
+[2026-12-02 16:43:32Z] LATIDO | cuenta Alpaca 99,881.27 $ (hoy -2.57 $) | capital libre del bot 548.42 $ | posiciones: HOOD stop 75.0287 tp 75.9326, TRUMP/USD stop 0.779644 tp 0.789037 | vigilando 10 activos
+[2026-12-02 16:46:18Z] HYPE/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:46:18Z] COMPRA HYPE/USD 164.52$ a 66.5145
+[2026-12-02 16:48:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:48:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:48:43Z] LATIDO | cuenta Alpaca 99,880.96 $ (hoy -2.88 $) | capital libre del bot 383.90 $ | posiciones: HOOD stop 75.0287 tp 75.9326, TRUMP/USD stop 0.779644 tp 0.789037, HYPE/USD stop 66.8471 tp 67.0466 | vigilando 10 activos
+[2026-12-02 16:49:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:49:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:49:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:50:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:50:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:50:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:51:08Z] VENTA TRUMP/USD a 0.7905475 (take-profit, 8 min) pnl +1.15 $
+[2026-12-02 16:51:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:51:08Z] TSLA: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:51:08Z] COMPRA TSLA 186.02$ a 423.35
+[2026-12-02 16:51:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:51:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:52:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:52:31Z] VENTA HOOD a 75.435 (trailing, 17 min) pnl -0.49 $
+[2026-12-02 16:52:52Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:53:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:53:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:53:54Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:53:54Z] LATIDO | cuenta Alpaca 99,872.41 $ (hoy -11.43 $) | capital libre del bot 569.13 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, TSLA stop 421.657 tp 426.737 | vigilando 10 activos
+[2026-12-02 16:54:15Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:54:36Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:54:57Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:55:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:55:17Z] HOOD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 16:55:17Z] COMPRA HOOD 170.74$ a 75.365
+[2026-12-02 16:55:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:55:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:56:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:56:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:57:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:57:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:57:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:58:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:58:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:58:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:59:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:59:06Z] LATIDO | cuenta Alpaca 99,872.46 $ (hoy -11.38 $) | capital libre del bot 398.39 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, TSLA stop 421.657 tp 426.737, HOOD stop 75.0635 tp 75.9679 | vigilando 10 activos
+[2026-12-02 16:59:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 16:59:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:00:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:00:29Z] Criptos disponibles en Alpaca: AAVE/USD, ADA/USD, ARB/USD, AVAX/USD, BAT/USD, BCH/USD, BONK/USD, BTC/USD, CRV/USD, DOGE/USD, DOT/USD, ETH/USD, FIL/USD, GRT/USD, HYPE/USD, LDO/USD, LINK/USD, LTC/USD, ONDO/USD, PEPE/USD, POL/USD, RENDER/USD, SHIB/USD, SKY/USD, SOL/USD, SUSHI/USD, TRUMP/USD, UNI/USD, WIF/USD, XRP/USD, XTZ/USD, YFI/USD
+[2026-12-02 17:00:29Z] Universo elegido (volatilidad 1 min): TRUMP/USD 0.19%, PEPE/USD 0.17%, FIL/USD 0.16%, BONK/USD 0.16%, SUSHI/USD 0.15%, ARB/USD 0.14%, HYPE/USD 0.14%, UNI/USD 0.14%, WIF/USD 0.14%, SKY/USD 0.13%
+[2026-12-02 17:00:30Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:00:51Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:01:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:01:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:01:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:02:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:02:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:02:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:03:16Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:03:37Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:03:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:04:18Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:04:18Z] LATIDO | cuenta Alpaca 99,872.16 $ (hoy -11.68 $) | capital libre del bot 398.39 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, TSLA stop 421.657 tp 426.737, HOOD stop 75.0635 tp 75.9679 | vigilando 10 activos
+[2026-12-02 17:04:39Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:05:00Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:05:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:05:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:06:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:06:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:06:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:07:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:07:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:07:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:08:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:08:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:08:28Z] VENTA HOOD a 75.605 (trailing, 13 min) pnl -0.31 $
+[2026-12-02 17:08:49Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:08:49Z] HOOD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 17:08:49Z] COMPRA HOOD 170.64$ a 75.605
+[2026-12-02 17:09:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:09:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:09:31Z] LATIDO | cuenta Alpaca 99,872.34 $ (hoy -11.50 $) | capital libre del bot 398.17 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, TSLA stop 421.657 tp 426.737, HOOD stop 75.3026 tp 76.2098 | vigilando 10 activos
+[2026-12-02 17:09:51Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:10:12Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:10:33Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:10:54Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:11:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:11:14Z] WIF/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 17:11:15Z] COMPRA WIF/USD 119.45$ a 0.139915
+[2026-12-02 17:11:15Z] VENTA HOOD a 75.27 (stop-loss, 2 min) pnl -1.60 $
+[2026-12-02 17:11:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:11:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:12:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:12:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:12:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:13:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:13:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:14:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:14:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:14:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:14:42Z] LATIDO | cuenta Alpaca 99,871.78 $ (hoy -12.06 $) | capital libre del bot 447.76 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, TSLA stop 421.657 tp 426.737, WIF/USD stop 0.139355 tp 0.141034 | vigilando 10 activos
+[2026-12-02 17:15:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:15:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:15:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:16:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:16:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:16:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:17:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:17:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:17:49Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:18:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:18:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:18:51Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:19:12Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:19:33Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:19:54Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:19:54Z] LATIDO | cuenta Alpaca 99,871.80 $ (hoy -12.04 $) | capital libre del bot 447.76 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, TSLA stop 421.657 tp 426.737, WIF/USD stop 0.139355 tp 0.141034 | vigilando 10 activos
+[2026-12-02 17:20:15Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:20:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:20:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:20:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:20:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:21:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:21:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:21:17Z] VENTA TSLA a 422.1 (tiempo 30m, 30 min) pnl -1.48 $
+[2026-12-02 17:21:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:21:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:21:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:21:59Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:22:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:22:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:22:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:22:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:23:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:23:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:23:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:23:23Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:23:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:23:44Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:24:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:24:05Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:24:05Z] PLTR: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 17:24:05Z] COMPRA PLTR 189.69$ a 182.59
+[2026-12-02 17:24:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:24:26Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:24:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:24:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:25:07Z] TRUMP/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 17:25:07Z] COMPRA TRUMP/USD 132.78$ a 0.7826
+[2026-12-02 17:25:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:25:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:25:08Z] LATIDO | cuenta Alpaca 99,877.02 $ (hoy -6.82 $) | capital libre del bot 309.83 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, PLTR stop 183.503 tp 184.051, TRUMP/USD stop 0.77947 tp 0.788861 | vigilando 10 activos
+[2026-12-02 17:25:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:25:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:25:29Z] VENTA PLTR a 182.895 (trailing, 1 min) pnl -0.63 $
+[2026-12-02 17:25:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:25:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:26:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:26:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:26:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:26:31Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:26:52Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:26:52Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:27:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:27:13Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:27:34Z] VENTA TRUMP/USD a 0.782845 (trailing, 2 min) pnl -0.62 $
+[2026-12-02 17:27:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:27:34Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:27:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:27:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:28:16Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:28:16Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:28:37Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:28:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:28:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:28:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:29:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:29:19Z] UNI/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 17:29:19Z] COMPRA UNI/USD 189.31$ a 4.85705
+[2026-12-02 17:29:19Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:29:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:29:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:30:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:30:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:30:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:30:23Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:30:23Z] LATIDO | cuenta Alpaca 99,870.19 $ (hoy -13.65 $) | capital libre del bot 441.74 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, UNI/USD stop 4.83762 tp 4.89591 | vigilando 10 activos
+[2026-12-02 17:30:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:30:44Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:31:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:31:05Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:31:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:31:25Z] VENTA UNI/USD a 4.863 (trailing, 2 min) pnl -0.71 $
+[2026-12-02 17:31:26Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:31:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:31:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:32:07Z] BONK/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 17:32:07Z] COMPRA BONK/USD 189.1$ a 2.175e-06
+[2026-12-02 17:32:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:32:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:32:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:32:28Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:32:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:32:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:33:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:33:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:33:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:33:31Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:33:52Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:33:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:34:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:34:13Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:34:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:34:34Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:34:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:34:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:35:16Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:35:16Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:35:37Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:35:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:35:37Z] LATIDO | cuenta Alpaca 99,872.28 $ (hoy -11.56 $) | capital libre del bot 441.24 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, BONK/USD stop 2.1663e-06 tp 2.1924e-06 | vigilando 10 activos
+[2026-12-02 17:35:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:35:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:36:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:36:19Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:36:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:36:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:37:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:37:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:37:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:37:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:37:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:37:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:38:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:38:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:38:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:38:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:38:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:38:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:39:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:39:07Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:39:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:39:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:39:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:39:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:40:09Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:40:09Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:40:30Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:40:30Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:40:51Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:40:51Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:40:51Z] LATIDO | cuenta Alpaca 99,872.28 $ (hoy -11.56 $) | capital libre del bot 441.24 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, BONK/USD stop 2.1663e-06 tp 2.1924e-06 | vigilando 10 activos
+[2026-12-02 17:41:12Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:41:12Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:41:33Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:41:33Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:41:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:41:54Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:42:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:42:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:42:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:42:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:42:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:42:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:43:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:43:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:43:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:43:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:43:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:43:59Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:44:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:44:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:44:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:44:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:45:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:45:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:45:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:45:23Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:45:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:45:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:46:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:46:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:46:05Z] LATIDO | cuenta Alpaca 99,872.28 $ (hoy -11.56 $) | capital libre del bot 441.24 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, BONK/USD stop 2.1663e-06 tp 2.1924e-06 | vigilando 10 activos
+[2026-12-02 17:46:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:46:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:46:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:46:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:47:08Z] VENTA BONK/USD a 2.165e-06 (stop-loss, 15 min) pnl -1.81 $
+[2026-12-02 17:47:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:47:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:47:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:47:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:47:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:47:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:48:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:48:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:48:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:48:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:48:52Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:48:52Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:49:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:49:13Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:49:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:49:34Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:49:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:49:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:50:16Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:50:16Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:50:37Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:50:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:50:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:50:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:51:18Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:51:19Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:51:19Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 17:51:39Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:51:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:52:00Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:52:00Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:52:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:52:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:52:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:52:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:53:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:53:03Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:53:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:53:24Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:53:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:53:45Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:54:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:54:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:54:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:54:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:54:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:54:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:55:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:55:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:55:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:55:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:55:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:55:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:56:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:56:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:56:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:56:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:56:32Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 17:56:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:56:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:57:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:57:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:57:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:57:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:57:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:57:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:58:16Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:58:16Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:58:37Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:58:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:58:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:58:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:59:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:59:19Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 17:59:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 17:59:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:00:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:00:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:00:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:00:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:00:43Z] Criptos disponibles en Alpaca: AAVE/USD, ADA/USD, ARB/USD, AVAX/USD, BAT/USD, BCH/USD, BONK/USD, BTC/USD, CRV/USD, DOGE/USD, DOT/USD, ETH/USD, FIL/USD, GRT/USD, HYPE/USD, LDO/USD, LINK/USD, LTC/USD, ONDO/USD, PEPE/USD, POL/USD, RENDER/USD, SHIB/USD, SKY/USD, SOL/USD, SUSHI/USD, TRUMP/USD, UNI/USD, WIF/USD, XRP/USD, XTZ/USD, YFI/USD
+[2026-12-02 18:00:43Z] Universo elegido (volatilidad 1 min): TRUMP/USD 0.18%, PEPE/USD 0.16%, SUSHI/USD 0.15%, FIL/USD 0.14%, BONK/USD 0.14%, ARB/USD 0.14%, WIF/USD 0.13%, UNI/USD 0.13%, CRV/USD 0.12%, HYPE/USD 0.12%
+[2026-12-02 18:00:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:00:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:01:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:01:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:01:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:01:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:01:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:01:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:01:46Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:02:07Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:02:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:02:28Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:02:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:02:49Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:02:49Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:03:10Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:03:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:03:31Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:03:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:03:52Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:03:52Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:04:13Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:04:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:04:34Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:04:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:04:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:04:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:05:16Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:05:16Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:05:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:05:37Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:05:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:05:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:06:18Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:06:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:06:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:06:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:07:00Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:07:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:07:01Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:07:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:07:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:07:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:07:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:08:03Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:08:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:08:26Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:08:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:08:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:08:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:09:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:09:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:09:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:09:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:09:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:09:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:10:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:10:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:10:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:10:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:10:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:10:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:11:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:11:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:11:34Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:11:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:11:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:11:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:12:16Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:12:16Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:12:16Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:12:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:12:37Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:12:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:12:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:13:19Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:13:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:13:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:13:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:14:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:14:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:14:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:14:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:14:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:14:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:15:03Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:15:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:15:24Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:15:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:15:45Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:15:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:16:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:16:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:16:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:16:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:16:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:16:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:17:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:17:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:17:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:17:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:17:32Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:17:54Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:17:54Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:18:15Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:18:15Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:18:36Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:18:36Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:18:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:18:57Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:19:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:19:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:19:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:19:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:19:59Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:19:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:20:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:20:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:20:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:20:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:21:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:21:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:21:23Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:21:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:21:44Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:21:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:22:05Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:22:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:22:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:22:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:22:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:22:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:22:49Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:23:09Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:23:09Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:23:30Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:23:30Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:23:54Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:23:54Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:24:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:24:15Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:24:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:24:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:24:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:24:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:25:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:25:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:25:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:25:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:25:59Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:25:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:26:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:26:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:26:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:26:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:27:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:27:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:27:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:27:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:27:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:27:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:28:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:28:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:28:06Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:28:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:28:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:28:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:28:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:29:09Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:29:09Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:29:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:29:30Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:29:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:29:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:30:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:30:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:30:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:30:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:30:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:30:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:31:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:31:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:31:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:31:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:31:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:31:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:32:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:32:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:32:39Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:32:39Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:33:00Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:33:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:33:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:33:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:33:22Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:33:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:33:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:34:03Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:34:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:34:26Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:34:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:34:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:34:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:35:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:35:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:35:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:35:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:35:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:35:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:36:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:36:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:36:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:36:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:36:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:36:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:37:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:37:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:37:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:37:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:37:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:37:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:38:16Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:38:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:38:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:38:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:38:38Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:38:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:38:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:39:19Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:39:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:39:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:39:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:40:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:40:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:40:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:40:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:40:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:40:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:41:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:41:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:41:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:41:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:41:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:41:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:42:07Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:42:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:42:28Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:42:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:42:49Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:42:49Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:43:10Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:43:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:43:31Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:43:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:43:52Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:43:52Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:43:52Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:44:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:44:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:44:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:44:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:44:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:44:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:45:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:45:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:45:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:45:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:45:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:45:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:46:19Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:46:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:46:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:46:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:47:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:47:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:47:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:47:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:47:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:47:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:48:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:48:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:48:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:48:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:48:45Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:48:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:49:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:49:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:49:07Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:49:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:49:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:49:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:49:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:50:09Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:50:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:50:30Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:50:30Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:50:51Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:50:51Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:51:12Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:51:12Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:51:33Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:51:33Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:51:54Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:51:54Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:52:15Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:52:15Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:52:36Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:52:36Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:52:57Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:52:57Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:53:18Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:53:18Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:53:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:53:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:54:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:54:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:54:23Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:54:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:54:23Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 18:54:44Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:54:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:55:05Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:55:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:55:26Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:55:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:55:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:55:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:56:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:56:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:56:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:56:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:56:49Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:56:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:57:10Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:57:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:57:31Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:57:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:57:52Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:57:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:58:13Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:58:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:58:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:58:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:58:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:58:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:59:16Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:59:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:59:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 18:59:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 18:59:40Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 19:00:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:00:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:00:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:00:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:00:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:00:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:01:04Z] Criptos disponibles en Alpaca: AAVE/USD, ADA/USD, ARB/USD, AVAX/USD, BAT/USD, BCH/USD, BONK/USD, BTC/USD, CRV/USD, DOGE/USD, DOT/USD, ETH/USD, FIL/USD, GRT/USD, HYPE/USD, LDO/USD, LINK/USD, LTC/USD, ONDO/USD, PEPE/USD, POL/USD, RENDER/USD, SHIB/USD, SKY/USD, SOL/USD, SUSHI/USD, TRUMP/USD, UNI/USD, WIF/USD, XRP/USD, XTZ/USD, YFI/USD
+[2026-12-02 19:01:04Z] Universo elegido (volatilidad 1 min): TRUMP/USD 0.16%, PEPE/USD 0.15%, SUSHI/USD 0.14%, WIF/USD 0.13%, BONK/USD 0.13%, FIL/USD 0.13%, ARB/USD 0.12%, BAT/USD 0.12%, SHIB/USD 0.12%, UNI/USD 0.11%
+[2026-12-02 19:01:05Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:01:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:01:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:01:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:01:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:01:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:02:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:02:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:02:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:02:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:02:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:02:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:03:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:03:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:03:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:03:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:03:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:03:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:04:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:04:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:04:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:04:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:05:00Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:05:00Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:05:00Z] LATIDO | cuenta Alpaca 99,867.58 $ (hoy -16.26 $) | capital libre del bot 628.53 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 19:05:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:05:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:05:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:05:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:06:03Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:06:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:06:24Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:06:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:06:45Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:06:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:07:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:07:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:07:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:07:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:07:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:07:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:08:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:08:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:08:08Z] HOOD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 19:08:09Z] COMPRA HOOD 188.56$ a 75.205
+[2026-12-02 19:08:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:08:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:08:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:08:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:09:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:09:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:09:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:09:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:09:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:09:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:10:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:10:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:10:14Z] LATIDO | cuenta Alpaca 99,867.64 $ (hoy -16.20 $) | capital libre del bot 439.97 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, HOOD stop 74.9042 tp 75.8066 | vigilando 10 activos
+[2026-12-02 19:10:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:10:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:10:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:10:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:11:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:11:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:11:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:11:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:11:59Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:11:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:12:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:12:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:12:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:12:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:13:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:13:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:13:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:13:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:13:23Z] VENTA HOOD a 75.29 (trailing, 5 min) pnl -0.73 $
+[2026-12-02 19:13:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:13:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:14:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:14:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:14:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:14:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:14:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:14:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:15:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:15:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:15:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:15:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:15:29Z] LATIDO | cuenta Alpaca 99,867.91 $ (hoy -15.93 $) | capital libre del bot 627.80 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 19:15:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:15:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:16:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:16:11Z] BONK/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 19:16:11Z] COMPRA BONK/USD 188.34$ a 2.16e-06
+[2026-12-02 19:16:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:16:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:16:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:16:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:16:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:17:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:17:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:17:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:17:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:17:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:17:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:18:18Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:18:18Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:18:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:18:39Z] VENTA BONK/USD a 2.16e-06 (trailing, 2 min) pnl -0.94 $
+[2026-12-02 19:18:39Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:18:59Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:19:00Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:19:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:19:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:19:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:19:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:20:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:20:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:20:23Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:20:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:20:44Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:20:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:20:45Z] LATIDO | cuenta Alpaca 99,865.29 $ (hoy -18.55 $) | capital libre del bot 626.86 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 19:21:05Z] PEPE/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 19:21:05Z] COMPRA PEPE/USD 188.06$ a 3.445e-06
+[2026-12-02 19:21:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:21:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:21:26Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:21:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:21:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:21:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:22:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:22:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:22:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:22:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:22:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:22:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:23:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:23:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:23:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:23:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:23:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:23:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:24:13Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:24:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:24:34Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:24:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:24:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:24:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:25:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:25:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:25:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:25:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:25:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:25:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:25:59Z] LATIDO | cuenta Alpaca 99,864.83 $ (hoy -19.01 $) | capital libre del bot 438.80 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, PEPE/USD stop 3.43122e-06 tp 3.47256e-06 | vigilando 10 activos
+[2026-12-02 19:26:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:26:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:26:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:26:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:27:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:27:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:27:02Z] TSLA: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 19:27:02Z] COMPRA TSLA 131.64$ a 426.3
+[2026-12-02 19:27:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:27:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:27:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:27:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:28:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:28:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:28:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:28:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:28:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:28:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:29:07Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:29:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:29:28Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:29:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:29:49Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:29:49Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:30:10Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:30:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:30:31Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:30:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:30:52Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:30:52Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:31:13Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:31:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:31:13Z] LATIDO | cuenta Alpaca 99,864.63 $ (hoy -19.21 $) | capital libre del bot 307.16 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, PEPE/USD stop 3.43122e-06 tp 3.47256e-06, TSLA stop 424.595 tp 429.71 | vigilando 10 activos
+[2026-12-02 19:31:34Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:31:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:31:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:31:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:32:16Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:32:16Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:32:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:32:37Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:32:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:32:58Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:33:19Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:33:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:33:39Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:33:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:34:00Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:34:00Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:34:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:34:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:34:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:34:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:35:03Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:35:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:35:24Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:35:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:35:45Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:35:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:36:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:36:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:36:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:36:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:36:27Z] LATIDO | cuenta Alpaca 99,864.67 $ (hoy -19.17 $) | capital libre del bot 307.16 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, PEPE/USD stop 3.43122e-06 tp 3.47256e-06, TSLA stop 424.595 tp 429.71 | vigilando 10 activos
+[2026-12-02 19:36:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:36:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:37:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:37:09Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:37:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:37:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:37:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:37:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:38:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:38:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:38:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:38:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:38:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:38:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:39:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:39:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:39:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:39:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:39:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:39:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:40:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:40:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:40:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:40:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:40:59Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:40:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:41:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:41:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:41:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:41:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:41:41Z] LATIDO | cuenta Alpaca 99,864.68 $ (hoy -19.16 $) | capital libre del bot 307.16 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, PEPE/USD stop 3.43122e-06 tp 3.47256e-06, TSLA stop 424.595 tp 429.71 | vigilando 10 activos
+[2026-12-02 19:42:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:42:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:42:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:42:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:42:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:42:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:43:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:43:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:43:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:43:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:43:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:43:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:44:07Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:44:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:44:28Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:44:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:44:49Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:44:49Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:45:10Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:45:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:45:31Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:45:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:45:51Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:45:52Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:46:13Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:46:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:46:33Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:46:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:46:54Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:46:54Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:46:55Z] LATIDO | cuenta Alpaca 99,864.80 $ (hoy -19.04 $) | capital libre del bot 307.16 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, PEPE/USD stop 3.43122e-06 tp 3.47256e-06, TSLA stop 424.595 tp 429.71 | vigilando 10 activos
+[2026-12-02 19:47:15Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:47:15Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:47:36Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:47:36Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:47:57Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:47:57Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:48:18Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:48:18Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:48:39Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:48:39Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:48:39Z] VENTA TSLA a 426.79 (trailing, 22 min) pnl -0.51 $
+[2026-12-02 19:49:00Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:49:00Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:49:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:49:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:49:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:49:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:50:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:50:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:50:23Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:50:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:50:44Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:50:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:51:05Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:51:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:51:26Z] VENTA PEPE/USD a 3.44e-06 (tiempo 30m, 30 min) pnl -1.21 $
+[2026-12-02 19:51:26Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:51:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:51:26Z] COIN: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 19:51:26Z] COMPRA COIN 187.54$ a 108.36
+[2026-12-02 19:51:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:51:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:52:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:52:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:52:09Z] LATIDO | cuenta Alpaca 99,863.88 $ (hoy -19.96 $) | capital libre del bot 437.60 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, COIN stop 108.902 tp 109.227 | vigilando 10 activos
+[2026-12-02 19:52:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:52:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:52:30Z] VENTA COIN a 108.435 (trailing, 1 min) pnl -0.81 $
+[2026-12-02 19:52:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:52:51Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:53:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:53:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:53:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:53:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:53:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:53:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:54:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:54:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:54:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:54:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:54:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:54:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:55:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:55:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:55:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:55:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:55:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:55:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:56:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:56:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:56:20Z] PLTR: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 19:56:20Z] COMPRA PLTR 187.3$ a 182.455
+[2026-12-02 19:56:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:56:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:57:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:57:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:57:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:57:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:57:23Z] VENTA PLTR a 182.56 (trailing, 1 min) pnl -0.83 $
+[2026-12-02 19:57:23Z] LATIDO | cuenta Alpaca 99,863.75 $ (hoy -20.09 $) | capital libre del bot 623.50 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 19:57:44Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:57:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:58:05Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:58:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:58:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:58:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:58:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:58:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:59:07Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:59:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:59:28Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:59:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 19:59:49Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 19:59:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:00:10Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:00:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:00:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:00:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:00:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:00:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:01:13Z] Criptos disponibles en Alpaca: AAVE/USD, ADA/USD, ARB/USD, AVAX/USD, BAT/USD, BCH/USD, BONK/USD, BTC/USD, CRV/USD, DOGE/USD, DOT/USD, ETH/USD, FIL/USD, GRT/USD, HYPE/USD, LDO/USD, LINK/USD, LTC/USD, ONDO/USD, PEPE/USD, POL/USD, RENDER/USD, SHIB/USD, SKY/USD, SOL/USD, SUSHI/USD, TRUMP/USD, UNI/USD, WIF/USD, XRP/USD, XTZ/USD, YFI/USD
+[2026-12-02 20:01:13Z] Universo elegido (volatilidad 1 min): PEPE/USD 0.14%, TRUMP/USD 0.14%, FIL/USD 0.11%, WIF/USD 0.11%, ARB/USD 0.11%, BONK/USD 0.11%, SHIB/USD 0.11%, HYPE/USD 0.11%, SUSHI/USD 0.10%, BAT/USD 0.10%
+[2026-12-02 20:01:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:01:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:01:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:01:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:01:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:01:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:02:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:02:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:02:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:02:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:02:38Z] LATIDO | cuenta Alpaca 99,863.73 $ (hoy -20.11 $) | capital libre del bot 623.50 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 20:02:59Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:02:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:03:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:03:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:03:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:03:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:04:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:04:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:04:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:04:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:04:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:04:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:05:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:05:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:05:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:05:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:05:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:05:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:06:07Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:06:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:06:28Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:06:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:06:49Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:06:49Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:07:10Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:07:10Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:07:31Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:07:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:07:52Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:07:52Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:07:52Z] LATIDO | cuenta Alpaca 99,863.73 $ (hoy -20.11 $) | capital libre del bot 623.50 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 20:08:13Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:08:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:08:33Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:08:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:08:54Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:08:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:09:15Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:09:15Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:09:36Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:09:36Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:09:57Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:09:57Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:10:18Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:10:18Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:10:39Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:10:39Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:11:00Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:11:00Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:11:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:11:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:11:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:11:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:12:03Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:12:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:12:24Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:12:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:12:45Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:12:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:13:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:13:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:13:06Z] LATIDO | cuenta Alpaca 99,863.73 $ (hoy -20.11 $) | capital libre del bot 623.50 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 20:13:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:13:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:13:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:13:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:14:09Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:14:09Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:14:30Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:14:30Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:14:51Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:14:51Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:15:12Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:15:12Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:15:33Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:15:33Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:15:54Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:15:54Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:16:15Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:16:15Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:16:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:16:36Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:16:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:16:57Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:17:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:17:17Z] ARB/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 20:17:17Z] COMPRA ARB/USD 187.05$ a 0.1186745
+[2026-12-02 20:17:18Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:17:38Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:17:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:17:59Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:17:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:18:20Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:18:20Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:18:20Z] LATIDO | cuenta Alpaca 99,862.72 $ (hoy -21.12 $) | capital libre del bot 436.45 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, ARB/USD stop 0.1182 tp 0.119624 | vigilando 10 activos
+[2026-12-02 20:18:41Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:18:41Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:19:02Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:19:02Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:19:23Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:19:23Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:19:44Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:19:44Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:20:05Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:20:05Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:20:26Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:20:26Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:20:47Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:20:47Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:21:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:21:08Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:21:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:21:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:21:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:21:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:22:10Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:22:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:22:31Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:22:31Z] VENTA ARB/USD a 0.1186765 (trailing, 5 min) pnl -0.93 $
+[2026-12-02 20:22:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:22:32Z] SUSHI/USD: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 20:22:32Z] COMPRA SUSHI/USD 186.77$ a 0.1496285
+[2026-12-02 20:22:52Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:22:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:23:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:23:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:23:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:23:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:23:35Z] LATIDO | cuenta Alpaca 99,860.69 $ (hoy -23.15 $) | capital libre del bot 435.80 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, SUSHI/USD stop 0.14903 tp 0.150826 | vigilando 10 activos
+[2026-12-02 20:23:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:23:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:24:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:24:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:24:37Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:24:38Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:24:38Z] VENTA SUSHI/USD a 0.1498315 (trailing, 2 min) pnl -0.68 $
+[2026-12-02 20:24:58Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:24:59Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:25:19Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:25:19Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:25:40Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:25:40Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:26:01Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:26:01Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:26:22Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:26:22Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:26:43Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:26:43Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:27:04Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:27:04Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:27:25Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:27:25Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:27:46Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:27:46Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:28:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:28:07Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:28:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:28:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:28:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:28:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:28:48Z] LATIDO | cuenta Alpaca 99,860.82 $ (hoy -23.02 $) | capital libre del bot 621.89 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034 | vigilando 10 activos
+[2026-12-02 20:29:09Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:29:09Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:29:30Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:29:31Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:29:51Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:29:51Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:30:12Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:30:13Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:30:13Z] TSLA: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 20:30:13Z] COMPRA TSLA 186.57$ a 427.16
+[2026-12-02 20:30:34Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:30:34Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:30:55Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:30:55Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:31:15Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:31:16Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:31:36Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:31:36Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:31:57Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:31:57Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:32:18Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:32:18Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:32:39Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:32:39Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:33:00Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:33:00Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:33:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:33:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:33:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:33:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:34:03Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:34:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:34:03Z] LATIDO | cuenta Alpaca 99,860.58 $ (hoy -23.26 $) | capital libre del bot 435.32 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, TSLA stop 425.451 tp 430.577 | vigilando 10 activos
+[2026-12-02 20:34:24Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:34:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:34:45Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:34:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:35:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:35:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:35:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:35:27Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:35:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:35:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:36:08Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:36:09Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:36:29Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:36:29Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:36:50Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:36:50Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:37:11Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:37:11Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:37:32Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:37:32Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:37:53Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:37:53Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:38:14Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:38:14Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:38:35Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:38:35Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:38:56Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:38:56Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:39:17Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:39:17Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:39:18Z] LATIDO | cuenta Alpaca 99,860.89 $ (hoy -22.95 $) | capital libre del bot 435.32 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, TSLA stop 425.451 tp 430.577 | vigilando 10 activos
+[2026-12-02 20:39:39Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:39:39Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:40:00Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:40:00Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:40:21Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:40:21Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:40:42Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:40:42Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:41:03Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:41:03Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:41:24Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:41:24Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:41:24Z] VENTA TSLA a 427.17 (trailing, 11 min) pnl -0.93 $
+[2026-12-02 20:41:45Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:41:45Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:42:06Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:42:06Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:42:27Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:42:28Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:42:48Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:42:48Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:43:09Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:43:09Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:43:09Z] TSLA: señal de compra (stop -0.40%, objetivo +0.80%) -> Gemini APRUEBA: sin Gemini
+[2026-12-02 20:43:09Z] COMPRA TSLA 186.29$ a 427.235
+[2026-12-02 20:43:30Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:43:30Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:43:51Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:43:51Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:44:12Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:44:12Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:44:33Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:44:33Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:44:33Z] LATIDO | cuenta Alpaca 99,860.68 $ (hoy -23.16 $) | capital libre del bot 434.67 $ | posiciones: HYPE/USD stop 66.9876 tp 67.0466, WIF/USD stop 0.140615 tp 0.141034, TSLA stop 425.526 tp 430.653 | vigilando 10 activos
+[2026-12-02 20:44:54Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:44:54Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:45:15Z] WIF/USD: error HTTP 404: {"code":40410000,"message":"position not found: WIFUSD"} -> no se opera
+[2026-12-02 20:45:15Z] HYPE/USD: error HTTP 404: {"code":40410000,"message":"position not found: HYPEUSD"} -> no se opera
+[2026-12-02 20:45:15Z] Fin de turno, se guarda el estado.
