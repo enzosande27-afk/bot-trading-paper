@@ -1,4 +1,4 @@
-# Analista NBA — informe (05/12/2026 03:36 h España)
+# Analista NBA — informe (06/12/2026 02:51 h España)
 
 > Simulación: no se apuesta dinero real.
 
@@ -6,7 +6,7 @@
 
 | Bankroll | Apuestas cerradas | Acierto | Apostado | Beneficio | ROI | CLV medio |
 |---|---|---|---|---|---|---|
-| **1000.23 €** (inicio 1000 €) | 7 (0 pendientes) | 57.1% | 177.93 € | +0.23 € | +0.13% | — |
+| **1000.23 €** (inicio 1000 €) | 7 (1 pendientes) | 57.1% | 177.93 € | +0.23 € | +0.13% | — |
 
 | Mercado | Apuestas | Beneficio | ROI |
 |---|---|---|---|
@@ -18,22 +18,23 @@
 
 | Partido | Prob. local (modelo) | Margen previsto | Total previsto | Apuesta |
 |---|---|---|---|---|
+| MEM @ POR | 70.9% | POR +5.5 | 222.8 | **handicap POR -3.5 @ 1.862** (valor 5.55%, 16.08 €) |
 
 ## Ranking Elo
 
 | # | Equipo | Elo |
 |---|---|---|
-| 1 | SA | 1683 |
+| 1 | SA | 1688 |
 | 2 | BOS | 1654 |
 | 3 | HOU | 1643 |
 | 4 | DET | 1634 |
 | 5 | MIN | 1627 |
 | 6 | POR | 1603 |
 | 7 | LAL | 1592 |
-| 8 | MIA | 1578 |
-| 9 | PHI | 1576 |
-| 10 | ATL | 1574 |
-| 11 | NY | 1571 |
+| 8 | ATL | 1581 |
+| 9 | MIA | 1578 |
+| 10 | NY | 1571 |
+| 11 | PHI | 1569 |
 | 12 | OKC | 1539 |
 | 13 | ORL | 1533 |
 | 14 | DEN | 1529 |
@@ -46,7 +47,7 @@
 | 21 | PHX | 1485 |
 | 22 | GS | 1478 |
 | 23 | LON | 1477 |
-| 24 | DAL | 1471 |
+| 24 | DAL | 1467 |
 | 25 | CHI | 1440 |
 | 26 | LAC | 1424 |
 | 27 | IND | 1408 |
@@ -62,6 +63,7 @@
 
 | Partido | Apuesta | Cuota | Stake | Resultado |
 |---|---|---|---|---|
+| MEM @ POR | handicap POR -3.5 | 1.862 | 16.08 € | pendiente  |
 | UTAH @ POR | total under 225.5 | 1.926 | 19.69 € | perdida (-19.69 €) |
 | WSH @ MIA | moneyline MIA  | 1.223 | 40.44 € | ganada (9.02 €) |
 | BKN @ OKC | handicap BKN 11.5 | 1.952 | 20.05 € | ganada (19.09 €) |
