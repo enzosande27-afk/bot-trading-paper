@@ -1,4 +1,4 @@
-# Analista NBA — informe (08/12/2026 07:52 h España)
+# Analista NBA — informe (09/12/2026 05:58 h España)
 
 > Simulación: no se apuesta dinero real.
 
@@ -18,8 +18,6 @@
 
 | Partido | Prob. local (modelo) | Margen previsto | Total previsto | Apuesta |
 |---|---|---|---|---|
-| BOS @ ATL | 47.4% | ATL -0.6 | 217.0 | sin valor |
-| SA @ MEM | 38.9% | MEM -2.8 | 222.7 | sin valor |
 
 ## Ranking Elo
 
