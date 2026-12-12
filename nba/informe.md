@@ -1,4 +1,4 @@
-# Analista NBA — informe (11/12/2026 11:34 h España)
+# Analista NBA — informe (12/12/2026 11:42 h España)
 
 > Simulación: no se apuesta dinero real.
 
@@ -6,7 +6,7 @@
 
 | Bankroll | Apuestas cerradas | Acierto | Apostado | Beneficio | ROI | CLV medio |
 |---|---|---|---|---|---|---|
-| **984.40 €** (inicio 1000 €) | 14 (0 pendientes) | 50.0% | 335.80 € | -15.60 € | -4.65% | — |
+| **984.40 €** (inicio 1000 €) | 14 (5 pendientes) | 50.0% | 335.80 € | -15.60 € | -4.65% | — |
 
 | Mercado | Apuestas | Beneficio | ROI |
 |---|---|---|---|
@@ -18,14 +18,21 @@
 
 | Partido | Prob. local (modelo) | Margen previsto | Total previsto | Apuesta |
 |---|---|---|---|---|
-| SA @ BOS | 57.4% | BOS +1.9 | 216.6 | sin valor |
+| MIL @ MEM | 84.3% | MEM +10.4 | 225.3 | **moneyline MEM @ 1.259** (valor 6.11%, 39.38 €) |
+| CHA @ WSH | 54.2% | WSH +1.0 | 222.3 | sin valor |
+| ORL @ PHI | 62.5% | PHI +3.2 | 222.1 | sin valor |
+| GS @ CLE | 55.5% | CLE +1.4 | 227.0 | **handicap GS 3.5 @ 1.87** (valor 6.61%, 18.72 €) |
+| NY @ MIA | 60.2% | MIA +2.6 | 225.7 | **moneyline MIA @ 1.735** (valor 4.45%, 14.88 €) |
+| MIN @ PHX | 38.5% | PHX -2.9 | 221.2 | **moneyline MIN @ 1.769** (valor 8.78%, 28.08 €) |
+| DEN @ UTAH | 44.0% | UTAH -1.5 | 227.7 | sin valor |
+| ATL @ POR | 57.9% | POR +2.0 | 221.3 | **moneyline POR @ 1.855** (valor 7.41%, 21.33 €) |
 
 ## Ranking Elo
 
 | # | Equipo | Elo |
 |---|---|---|
-| 1 | SA | 1699 |
-| 2 | BOS | 1681 |
+| 1 | SA | 1691 |
+| 2 | BOS | 1689 |
 | 3 | HOU | 1654 |
 | 4 | DET | 1635 |
 | 5 | MIN | 1616 |
@@ -63,6 +70,11 @@
 
 | Partido | Apuesta | Cuota | Stake | Resultado |
 |---|---|---|---|---|
+| ATL @ POR | moneyline POR  | 1.855 | 21.33 € | pendiente  |
+| MIN @ PHX | moneyline MIN  | 1.769 | 28.08 € | pendiente  |
+| NY @ MIA | moneyline MIA  | 1.735 | 14.88 € | pendiente  |
+| GS @ CLE | handicap GS 3.5 | 1.87 | 18.72 € | pendiente  |
+| MIL @ MEM | moneyline MEM  | 1.259 | 39.38 € | pendiente  |
 | OKC @ PHX | total over 220.5 | 1.885 | 25.54 € | ganada (22.6 €) |
 | TOR @ MIL | moneyline MIL  | 3.27 | 21.58 € | perdida (-21.58 €) |
 | NO @ BKN | handicap BKN -1.5 | 1.952 | 23.9 € | ganada (22.75 €) |
@@ -73,7 +85,3 @@
 | UTAH @ POR | total under 225.5 | 1.926 | 19.69 € | perdida (-19.69 €) |
 | WSH @ MIA | moneyline MIA  | 1.223 | 40.44 € | ganada (9.02 €) |
 | BKN @ OKC | handicap BKN 11.5 | 1.952 | 20.05 € | ganada (19.09 €) |
-| NY @ MIL | handicap MIL 7.5 | 1.909 | 18.74 € | ganada (17.03 €) |
-| MEM @ DET | moneyline DET  | 1.402 | 38.37 € | ganada (15.42 €) |
-| MIN @ POR | moneyline POR  | 1.741 | 16.16 € | perdida (-16.16 €) |
-| ATL @ MIA | handicap ATL 3.5 | 1.926 | 24.48 € | perdida (-24.48 €) |
