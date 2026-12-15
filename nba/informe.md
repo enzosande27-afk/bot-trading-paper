@@ -1,4 +1,4 @@
-# Analista NBA — informe (14/12/2026 10:06 h España)
+# Analista NBA — informe (15/12/2026 16:04 h España)
 
 > Simulación: no se apuesta dinero real.
 
@@ -6,78 +6,69 @@
 
 | Bankroll | Apuestas cerradas | Acierto | Apostado | Beneficio | ROI | CLV medio |
 |---|---|---|---|---|---|---|
-| **1055.32 €** (inicio 1000 €) | 22 (5 pendientes) | 54.5% | 512.19 € | +55.32 € | +10.80% | — |
+| **1071.55 €** (inicio 1000 €) | 27 (0 pendientes) | 55.6% | 637.28 € | +71.55 € | +11.23% | — |
 
 | Mercado | Apuestas | Beneficio | ROI |
 |---|---|---|---|
-| handicap | 8 | +3.30 € | +2.2% |
-| moneyline | 10 | +55.20 € | +21.2% |
-| total | 4 | -3.18 € | -3.2% |
+| handicap | 9 | -17.37 € | -10.0% |
+| moneyline | 11 | +74.62 € | +24.9% |
+| total | 7 | +14.30 € | +8.7% |
 
 ## Partidos de hoy
 
 | Partido | Prob. local (modelo) | Margen previsto | Total previsto | Apuesta |
 |---|---|---|---|---|
-| TOR @ CHA | 45.0% | CHA -1.2 | 218.7 | sin valor |
-| BKN @ DET | 83.6% | DET +10.1 | 224.6 | **handicap DET -8.5 @ 1.943** (valor 7.39%, 20.67 €) |
-| PHI @ ORL | 62.9% | ORL +3.3 | 221.0 | sin valor |
-| WSH @ BOS | 91.8% | BOS +15.0 | 217.3 | **total over 214.5 @ 1.952** (valor 9.69%, 26.83 €) |
-| MIA @ CHI | 40.5% | CHI -2.4 | 231.0 | sin valor |
-| MIL @ DAL | 79.8% | DAL +8.5 | 229.1 | **total under 231.5 @ 1.909** (valor 5.44%, 15.79 €) |
-| GS @ MEM | 63.1% | MEM +3.3 | 220.4 | **total under 223.5 @ 1.893** (valor 7.58%, 22.41 €) |
-| NY @ HOU | 70.2% | HOU +5.3 | 224.1 | sin valor |
-| ATL @ PHX | 42.4% | PHX -1.9 | 225.2 | sin valor |
-| MIN @ UTAH | 28.1% | UTAH -5.8 | 224.4 | **moneyline MIN @ 1.493** (valor 7.35%, 39.39 €) |
-| NO @ LAL | 84.9% | LAL +10.7 | 228.7 | sin valor |
+| SA @ CLE | 27.8% | CLE -5.9 | 226.1 | sin valor |
+| DEN @ POR | 62.7% | POR +3.2 | 226.2 | sin valor |
 
 ## Ranking Elo
 
 | # | Equipo | Elo |
 |---|---|---|
-| 1 | BOS | 1694 |
+| 1 | BOS | 1697 |
 | 2 | SA | 1692 |
-| 3 | HOU | 1639 |
-| 4 | MIN | 1624 |
-| 5 | DET | 1615 |
-| 6 | LAL | 1590 |
-| 7 | ATL | 1579 |
-| 8 | MIA | 1573 |
-| 9 | NY | 1560 |
-| 10 | OKC | 1555 |
-| 11 | ORL | 1555 |
+| 3 | MIN | 1627 |
+| 4 | HOU | 1626 |
+| 5 | DET | 1605 |
+| 6 | LAL | 1592 |
+| 7 | MIA | 1579 |
+| 8 | NY | 1572 |
+| 9 | ORL | 1570 |
+| 10 | ATL | 1561 |
+| 11 | OKC | 1555 |
 | 12 | POR | 1544 |
-| 13 | MEM | 1534 |
-| 14 | PHI | 1533 |
-| 15 | DEN | 1524 |
-| 16 | STARS | 1521 |
-| 17 | GS | 1511 |
-| 18 | TOR | 1507 |
+| 13 | MEM | 1540 |
+| 14 | DEN | 1524 |
+| 15 | STARS | 1521 |
+| 16 | PHI | 1517 |
+| 17 | GS | 1506 |
+| 18 | DAL | 1499 |
 | 19 | WORLD | 1495 |
-| 20 | DAL | 1495 |
+| 20 | TOR | 1494 |
 | 21 | STRIPES | 1488 |
 | 22 | LON | 1477 |
-| 23 | CLE | 1456 |
-| 24 | PHX | 1456 |
+| 23 | PHX | 1474 |
+| 24 | CLE | 1456 |
 | 25 | IND | 1452 |
-| 26 | CHI | 1437 |
-| 27 | LAC | 1414 |
-| 28 | BKN | 1403 |
-| 29 | CHA | 1402 |
-| 30 | UTAH | 1391 |
-| 31 | NO | 1386 |
-| 32 | WSH | 1344 |
-| 33 | MIL | 1326 |
+| 26 | CHI | 1431 |
+| 27 | CHA | 1415 |
+| 28 | LAC | 1414 |
+| 29 | BKN | 1413 |
+| 30 | UTAH | 1387 |
+| 31 | NO | 1384 |
+| 32 | WSH | 1342 |
+| 33 | MIL | 1321 |
 | 34 | SAC | 1269 |
 
 ## Últimas apuestas
 
 | Partido | Apuesta | Cuota | Stake | Resultado |
 |---|---|---|---|---|
-| MIN @ UTAH | moneyline MIN  | 1.493 | 39.39 € | pendiente  |
-| GS @ MEM | total under 223.5 | 1.893 | 22.41 € | pendiente  |
-| MIL @ DAL | total under 231.5 | 1.909 | 15.79 € | pendiente  |
-| WSH @ BOS | total over 214.5 | 1.952 | 26.83 € | pendiente  |
-| BKN @ DET | handicap DET -8.5 | 1.943 | 20.67 € | pendiente  |
+| MIN @ UTAH | moneyline MIN  | 1.493 | 39.39 € | ganada (19.42 €) |
+| GS @ MEM | total under 223.5 | 1.893 | 22.41 € | perdida (-22.41 €) |
+| MIL @ DAL | total under 231.5 | 1.909 | 15.79 € | ganada (14.35 €) |
+| WSH @ BOS | total over 214.5 | 1.952 | 26.83 € | ganada (25.54 €) |
+| BKN @ DET | handicap DET -8.5 | 1.943 | 20.67 € | perdida (-20.67 €) |
 | NO @ SAC | moneyline SAC  | 2.4 | 20.66 € | perdida (-20.66 €) |
 | HOU @ CHI | moneyline CHI  | 4.48 | 19.47 € | ganada (67.76 €) |
 | BOS @ BKN | handicap BKN 8.5 | 1.87 | 13.87 € | perdida (-13.87 €) |
