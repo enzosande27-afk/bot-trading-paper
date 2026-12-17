@@ -1,4 +1,4 @@
-# Analista NBA — informe (16/12/2026 10:18 h España)
+# Analista NBA — informe (17/12/2026 02:33 h España)
 
 > Simulación: no se apuesta dinero real.
 
@@ -18,19 +18,7 @@
 
 | Partido | Prob. local (modelo) | Margen previsto | Total previsto | Apuesta |
 |---|---|---|---|---|
-| WSH @ BOS | 92.0% | BOS +15.2 | 219.0 | sin valor |
-| LAC @ CHA | 60.0% | CHA +2.5 | 218.5 | sin valor |
-| PHX @ DET | 76.0% | DET +7.2 | 220.9 | **handicap DET -4.5 @ 1.855** (valor 9.0%, 28.2 €) |
-| GS @ IND | 52.3% | IND +0.6 | 226.0 | sin valor |
-| CLE @ ORL | 77.3% | ORL +7.6 | 224.3 | sin valor |
-| DAL @ BKN | 47.7% | BKN -0.6 | 228.0 | **moneyline BKN @ 2.35** (valor 12.05%, 23.92 €) |
-| SA @ TOR | 35.3% | TOR -3.8 | 220.4 | **handicap SA -1.5 @ 1.917** (valor 10.26%, 29.95 €) |
-| UTAH @ CHI | 65.8% | CHI +4.1 | 228.5 | **handicap CHI -1.5 @ 1.885** (valor 10.19%, 30.84 €) |
-| MIA @ MEM | 54.5% | MEM +1.1 | 227.4 | **handicap MEM 1.5 @ 1.877** (valor 10.0%, 30.55 €) |
-| NY @ NO | 33.6% | NO -4.2 | 222.9 | **handicap NO 6.5 @ 1.847** (valor 6.19%, 19.57 €) |
-| SAC @ OKC | 88.5% | OKC +12.7 | 224.6 | **total under 226.5 @ 1.935** (valor 5.0%, 14.34 €) |
-| MIL @ HOU | 89.6% | HOU +13.4 | 232.2 | **handicap MIL 14.5 @ 1.952** (valor 4.78%, 13.46 €) |
-| LAL @ MIN | 64.6% | MIN +3.7 | 222.7 | **moneyline MIN @ 1.68** (valor 8.59%, 33.83 €) |
+| LAL @ MIN | 64.6% | MIN +3.7 | 222.7 | sin valor |
 
 ## Ranking Elo
 
