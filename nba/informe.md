@@ -1,4 +1,4 @@
-# Analista NBA — informe (24/12/2026 01:40 h España)
+# Analista NBA — informe (25/12/2026 01:35 h España)
 
 > Simulación: no se apuesta dinero real.
 
@@ -6,74 +6,67 @@
 
 | Bankroll | Apuestas cerradas | Acierto | Apostado | Beneficio | ROI | CLV medio |
 |---|---|---|---|---|---|---|
-| **1285.91 €** (inicio 1000 €) | 45 (5 pendientes) | 62.2% | 1100.58 € | +285.91 € | +25.98% | — |
+| **1213.52 €** (inicio 1000 €) | 50 (0 pendientes) | 58.0% | 1244.68 € | +213.52 € | +17.15% | — |
 
 | Mercado | Apuestas | Beneficio | ROI |
 |---|---|---|---|
-| handicap | 19 | +76.43 € | +17.5% |
-| moneyline | 15 | +90.37 € | +23.6% |
-| total | 11 | +119.11 € | +42.4% |
+| handicap | 21 | +12.17 € | +2.4% |
+| moneyline | 17 | +111.08 € | +25.6% |
+| total | 12 | +90.27 € | +29.2% |
 
 ## Partidos de hoy
 
 | Partido | Prob. local (modelo) | Margen previsto | Total previsto | Apuesta |
 |---|---|---|---|---|
-| TOR @ MEM | 68.0% | MEM +4.7 | 216.5 | **handicap TOR 6.5 @ 1.943** (valor 8.98%, 30.61 €) |
-| MIN @ MIL | 22.6% | MIL -7.7 | 228.9 | **moneyline MIL @ 4.93** (valor 11.2%, 9.16 €) |
-| OKC @ NO | 36.2% | NO -3.5 | 227.4 | **moneyline OKC @ 1.714** (valor 9.3%, 41.84 €) |
-| IND @ PHX | 67.6% | PHX +4.6 | 226.3 | sin valor |
-| DEN @ LAL | 71.8% | LAL +5.8 | 227.3 | **handicap LAL -3.5 @ 1.901** (valor 9.43%, 33.65 €) |
-| DAL @ SAC | 29.6% | SAC -5.4 | 224.0 | **total under 226.5 @ 1.952** (valor 8.55%, 28.84 €) |
-| GS @ LAC | 47.6% | LAC -0.6 | 223.1 | sin valor |
 
 ## Ranking Elo
 
 | # | Equipo | Elo |
 |---|---|---|
-| 1 | BOS | 1702 |
-| 2 | SA | 1693 |
-| 3 | HOU | 1641 |
-| 4 | LAL | 1629 |
-| 5 | DET | 1598 |
-| 6 | MIN | 1589 |
-| 7 | MIA | 1580 |
-| 8 | ATL | 1563 |
-| 9 | NY | 1557 |
-| 10 | ORL | 1546 |
-| 11 | OKC | 1544 |
-| 12 | DEN | 1537 |
-| 13 | POR | 1531 |
-| 14 | PHX | 1526 |
-| 15 | DAL | 1525 |
-| 16 | MEM | 1522 |
-| 17 | STARS | 1521 |
-| 18 | PHI | 1509 |
+| 1 | BOS | 1704 |
+| 2 | SA | 1696 |
+| 3 | HOU | 1657 |
+| 4 | LAL | 1600 |
+| 5 | MIN | 1592 |
+| 6 | DET | 1582 |
+| 7 | ATL | 1579 |
+| 8 | DEN | 1566 |
+| 9 | OKC | 1551 |
+| 10 | MIA | 1538 |
+| 11 | MEM | 1537 |
+| 12 | NY | 1531 |
+| 13 | DAL | 1529 |
+| 14 | POR | 1529 |
+| 15 | ORL | 1524 |
+| 16 | STARS | 1521 |
+| 17 | IND | 1501 |
+| 18 | CLE | 1497 |
 | 19 | WORLD | 1495 |
-| 20 | CLE | 1489 |
-| 21 | STRIPES | 1488 |
-| 22 | TOR | 1486 |
-| 23 | GS | 1481 |
+| 20 | PHX | 1494 |
+| 21 | PHI | 1493 |
+| 22 | CHI | 1491 |
+| 23 | STRIPES | 1488 |
 | 24 | LON | 1477 |
-| 25 | IND | 1469 |
-| 26 | CHI | 1449 |
-| 27 | CHA | 1444 |
-| 28 | BKN | 1423 |
-| 29 | LAC | 1369 |
-| 30 | UTAH | 1367 |
-| 31 | WSH | 1358 |
-| 32 | NO | 1351 |
-| 33 | MIL | 1304 |
-| 34 | SAC | 1280 |
+| 25 | GS | 1474 |
+| 26 | TOR | 1471 |
+| 27 | CHA | 1467 |
+| 28 | BKN | 1421 |
+| 29 | UTAH | 1393 |
+| 30 | LAC | 1377 |
+| 31 | WSH | 1349 |
+| 32 | NO | 1344 |
+| 33 | MIL | 1301 |
+| 34 | SAC | 1276 |
 
 ## Últimas apuestas
 
 | Partido | Apuesta | Cuota | Stake | Resultado |
 |---|---|---|---|---|
-| DAL @ SAC | total under 226.5 | 1.952 | 28.84 € | pendiente  |
-| DEN @ LAL | handicap LAL -3.5 | 1.901 | 33.65 € | pendiente  |
-| OKC @ NO | moneyline OKC  | 1.714 | 41.84 € | pendiente  |
-| MIN @ MIL | moneyline MIL  | 4.93 | 9.16 € | pendiente  |
-| TOR @ MEM | handicap TOR 6.5 | 1.943 | 30.61 € | pendiente  |
+| DAL @ SAC | total under 226.5 | 1.952 | 28.84 € | perdida (-28.84 €) |
+| DEN @ LAL | handicap LAL -3.5 | 1.901 | 33.65 € | perdida (-33.65 €) |
+| OKC @ NO | moneyline OKC  | 1.714 | 41.84 € | ganada (29.87 €) |
+| MIN @ MIL | moneyline MIL  | 4.93 | 9.16 € | perdida (-9.16 €) |
+| TOR @ MEM | handicap TOR 6.5 | 1.943 | 30.61 € | perdida (-30.61 €) |
 | DAL @ GS | total over 221.5 | 1.893 | 28.99 € | ganada (25.89 €) |
 | DET @ OKC | total over 217.5 | 1.885 | 32.9 € | ganada (29.12 €) |
 | GS @ MIL | handicap MIL 5.5 | 1.909 | 25.63 € | perdida (-25.63 €) |
