@@ -1,4 +1,4 @@
-# Analista NBA — informe (25/12/2026 01:35 h España)
+# Analista NBA — informe (26/12/2026 01:27 h España)
 
 > Simulación: no se apuesta dinero real.
 
@@ -18,6 +18,8 @@
 
 | Partido | Prob. local (modelo) | Margen previsto | Total previsto | Apuesta |
 |---|---|---|---|---|
+| OKC @ MIN | 65.5% | MIN +4.0 | 227.5 | sin valor |
+| DEN @ GS | 46.8% | GS -0.8 | 231.6 | sin valor |
 
 ## Ranking Elo
 
