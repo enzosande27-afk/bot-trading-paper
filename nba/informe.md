@@ -1,4 +1,4 @@
-# Analista NBA — informe (01/01/2027 02:32 h España)
+# Analista NBA — informe (02/01/2027 02:29 h España)
 
 > Simulación: no se apuesta dinero real.
 
@@ -6,64 +6,64 @@
 
 | Bankroll | Apuestas cerradas | Acierto | Apostado | Beneficio | ROI | CLV medio |
 |---|---|---|---|---|---|---|
-| **1275.80 €** (inicio 1000 €) | 58 (1 pendientes) | 58.6% | 1479.59 € | +275.80 € | +18.64% | — |
+| **1306.29 €** (inicio 1000 €) | 59 (0 pendientes) | 59.3% | 1509.78 € | +306.29 € | +20.29% | — |
 
 | Mercado | Apuestas | Beneficio | ROI |
 |---|---|---|---|
 | handicap | 24 | -12.57 € | -2.1% |
-| moneyline | 20 | +140.85 € | +27.6% |
+| moneyline | 21 | +171.34 € | +31.7% |
 | total | 14 | +147.52 € | +39.5% |
 
 ## Partidos de hoy
 
 | Partido | Prob. local (modelo) | Margen previsto | Total previsto | Apuesta |
 |---|---|---|---|---|
-| NY @ PHX | 54.5% | PHX +1.1 | 221.1 | **moneyline PHX @ 2.01** (valor 9.56%, 30.19 €) |
+| BOS @ UTAH | 17.9% | UTAH -9.5 | 230.1 | sin valor |
 
 ## Ranking Elo
 
 | # | Equipo | Elo |
 |---|---|---|
-| 1 | BOS | 1724 |
-| 2 | SA | 1720 |
+| 1 | SA | 1730 |
+| 2 | BOS | 1724 |
 | 3 | HOU | 1612 |
 | 4 | DET | 1599 |
-| 5 | LAL | 1592 |
-| 6 | OKC | 1591 |
-| 7 | MIN | 1590 |
-| 8 | DEN | 1569 |
-| 9 | ATL | 1560 |
+| 5 | OKC | 1594 |
+| 6 | LAL | 1594 |
+| 7 | DEN | 1582 |
+| 8 | MIN | 1577 |
+| 9 | ATL | 1563 |
 | 10 | DAL | 1545 |
-| 11 | NY | 1537 |
+| 11 | ORL | 1541 |
 | 12 | PHI | 1532 |
 | 13 | MEM | 1531 |
-| 14 | STARS | 1521 |
-| 15 | ORL | 1518 |
+| 14 | NY | 1523 |
+| 15 | STARS | 1521 |
 | 16 | POR | 1515 |
-| 17 | CHA | 1507 |
-| 18 | MIA | 1505 |
-| 19 | CLE | 1499 |
-| 20 | PHX | 1498 |
-| 21 | IND | 1498 |
-| 22 | WORLD | 1495 |
-| 23 | STRIPES | 1488 |
-| 24 | LON | 1477 |
-| 25 | TOR | 1476 |
+| 17 | PHX | 1512 |
+| 18 | CLE | 1503 |
+| 19 | MIA | 1502 |
+| 20 | CHA | 1497 |
+| 21 | WORLD | 1495 |
+| 22 | STRIPES | 1488 |
+| 23 | LON | 1477 |
+| 24 | TOR | 1476 |
+| 25 | IND | 1475 |
 | 26 | CHI | 1474 |
 | 27 | GS | 1472 |
-| 28 | BKN | 1413 |
+| 28 | BKN | 1426 |
 | 29 | UTAH | 1389 |
-| 30 | LAC | 1360 |
+| 30 | LAC | 1356 |
 | 31 | WSH | 1353 |
-| 32 | NO | 1332 |
-| 33 | MIL | 1294 |
-| 34 | SAC | 1256 |
+| 32 | NO | 1330 |
+| 33 | MIL | 1291 |
+| 34 | SAC | 1243 |
 
 ## Últimas apuestas
 
 | Partido | Apuesta | Cuota | Stake | Resultado |
 |---|---|---|---|---|
-| NY @ PHX | moneyline PHX  | 2.01 | 30.19 € | pendiente  |
+| NY @ PHX | moneyline PHX  | 2.01 | 30.19 € | ganada (30.49 €) |
 | HOU @ GS | moneyline GS  | 2.55 | 15.56 € | ganada (24.12 €) |
 | NY @ UTAH | moneyline UTAH  | 2.77 | 21.33 € | perdida (-21.33 €) |
 | PHI @ PHX | handicap PHI 3.5 | 1.943 | 29.54 € | perdida (-29.54 €) |
